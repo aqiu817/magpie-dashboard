@@ -4,7 +4,7 @@
   "description": "Sub2API-style usage dashboard for Magpie: stat cards, period comparison bars and model distribution ranking as one sidebar page",
   "type": "module",
   "main": "./plugin.mjs",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "author": "aqiu817",
   "repository": {
     "type": "git",
